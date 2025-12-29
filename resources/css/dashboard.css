@@ -1,0 +1,121 @@
+/* Barve */
+:root {
+    --color-primary: #FF3B30;      /* rdeča glavna */
+    --color-secondary: #E0E0E0;    /* zasedene mize */
+    --color-selected: #1D4ED8;     /* izbrana miza */
+    --color-available: #10B981;    /* proste mize */
+}
+
+/* Osnovni layout */
+body {
+    background-color: #F9FAFB;
+    font-family: 'Inter', sans-serif;
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+.header h1 {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
+/* Card */
+.card {
+    background-color: #fff;
+    border-radius: 0.75rem;
+    padding: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin-bottom: 1.5rem;
+}
+
+/* Labels & Inputs */
+label {
+    display: block;
+    font-size: 0.875rem;
+    color: #374151;
+    margin-bottom: 0.25rem;
+}
+
+input[type="time"], input[type="text"], select {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 0.375rem;
+    border: 1px solid #D1D5DB;
+}
+
+/* Desk Buttons */
+#deskMap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+}
+
+#deskMap button {
+    padding: 0.5rem;
+    border-radius: 0.375rem;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+#deskMap button.available {
+    background-color: var(--color-available);
+}
+
+#deskMap button.available:hover {
+    background-color: #059669;
+}
+
+#deskMap button.booked {
+    background-color: var(--color-secondary);
+    cursor: not-allowed;
+}
+
+#deskMap button.selected {
+    border: 2px solid var(--color-selected);
+}
+
+/* Submit button */
+#submitBtn {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 0.375rem;
+    background-color: var(--color-primary);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+#submitBtn:hover {
+    background-color: #E03127;
+}
+
+/* Legenda */
+.legend {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+}
+.legend span {
+    display: inline-block;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 0.25rem;
+}
+.legend .available { background-color: var(--color-available); }
+.legend .booked { background-color: var(--color-secondary); }
+.legend .selected { background-color: var(--color-selected); }
